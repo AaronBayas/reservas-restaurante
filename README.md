@@ -79,3 +79,19 @@ Ejemplo de cuerpo para `POST /api/reservas`:
 
 Reglas que valida el servidor: nombre de al menos 3 letras, correo válido, teléfono de 10 dígitos
 que empieza con 09, fecha de hoy en adelante, hora entre 12:00 y 21:00 y de 1 a 8 personas.
+
+## Scripts útiles
+
+```bash
+npm --prefix backend run ver-reservas   # muestra la tabla de reservas
+npm --prefix backend run ver-log        # muestra el registro de solicitudes
+```
+
+## Equipo
+
+| Integrante | Rama | Aporte |
+|---|---|---|
+| [AaronBayas](https://github.com/AaronBayas) | `aaron-bayas` | Estructura del proyecto y lógica del backend |
+| [jostin49](https://github.com/jostin49) | `jostin49` | Servidor, scripts y configuración del frontend |
+| [Piloso-Mayerly](https://github.com/Piloso-Mayerly) | `piloso-mayerly` | Interfaz de reserva |
+| [Ing-Jeff-Zambrano](https://github.com/Ing-Jeff-Zambrano) | `ing-jeff-zambrano` | Documentación del proyecto |
