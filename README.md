@@ -56,3 +56,26 @@ npm --prefix frontend run dev    # http://localhost:5173
 ```
 
 Abre http://localhost:5173, llena el formulario y pulsa **Confirmar reserva**.
+
+## API
+
+| Método | Ruta | Respuesta |
+|---|---|---|
+| GET | `/api/salud` | `{"estado":"ok","servicio":"reservas-backend"}` |
+| POST | `/api/reservas` | **201** reserva creada · **400** datos inválidos · **409** sin mesa libre |
+
+Ejemplo de cuerpo para `POST /api/reservas`:
+
+```json
+{
+  "nombre": "María Pérez",
+  "correo": "maria.perez@correo.com",
+  "telefono": "0991234567",
+  "fecha": "2026-12-03",
+  "hora": "19:30",
+  "personas": 4
+}
+```
+
+Reglas que valida el servidor: nombre de al menos 3 letras, correo válido, teléfono de 10 dígitos
+que empieza con 09, fecha de hoy en adelante, hora entre 12:00 y 21:00 y de 1 a 8 personas.
