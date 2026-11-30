@@ -13,3 +13,24 @@ Proyecto académico · Desarrollo Web · Datos de ejemplo.
 | Frontend | React 19 + Vite 7 (puerto 5173) |
 | Backend | Node.js + Express 5 (puerto 3001) |
 | Base de datos | SQLite con better-sqlite3 (`backend/data/reservas.db`) |
+
+## Estructura
+
+```text
+reservas-restaurante/
+├── backend/                 API REST
+│   └── src/
+│       ├── server.js                       arranque, CORS, JSON y rutas
+│       ├── middlewares/registroSolicitudes.js
+│       ├── routes/reservas.routes.js       POST /api/reservas
+│       ├── controllers/reservas.controller.js
+│       ├── validators/reserva.validator.js
+│       ├── db/database.js                  tablas mesas y reservas
+│       ├── db/reservas.repository.js       mesa libre + transacción
+│       └── scripts/verReservas.js, verLog.js
+└── frontend/                Interfaz de usuario
+    └── src/
+        ├── App.jsx                         formulario o confirmación
+        ├── services/reservasApi.js         enviarReserva (fetch POST)
+        └── components/FormularioReserva.jsx, ConfirmacionReserva.jsx
+```
