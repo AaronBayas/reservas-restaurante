@@ -34,3 +34,14 @@ reservas-restaurante/
         ├── services/reservasApi.js         enviarReserva (fetch POST)
         └── components/FormularioReserva.jsx, ConfirmacionReserva.jsx
 ```
+
+## Requisitos
+
+- Node.js 22 o superior y npm 10 o superior
+
+## Instalación
+
+```bash
+npm install --prefix backend
+npm install --prefix frontend
+```
