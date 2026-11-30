@@ -45,3 +45,14 @@ reservas-restaurante/
 npm install --prefix backend
 npm install --prefix frontend
 ```
+
+## Ejecución
+
+En dos terminales distintas:
+
+```bash
+npm --prefix backend run dev     # http://localhost:3001
+npm --prefix frontend run dev    # http://localhost:5173
+```
+
+Abre http://localhost:5173, llena el formulario y pulsa **Confirmar reserva**.
