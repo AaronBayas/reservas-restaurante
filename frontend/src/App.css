@@ -1,0 +1,91 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #f4efe6;
+  color: #2b2420;
+}
+
+.pagina { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
+
+.encabezado { text-align: center; margin-bottom: 24px; }
+.encabezado h1 { margin: 0; font-size: 2.4rem; color: #7a2e1d; letter-spacing: 1px; }
+.encabezado p { margin: 4px 0 0; color: #6b5d52; }
+
+.tarjeta {
+  background: #fff;
+  border: 1px solid #e0d6c8;
+  border-radius: 6px;
+  padding: 28px;
+}
+
+.formulario h2, .confirmacion h2 { margin-top: 0; }
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+input, select {
+  font: inherit;
+  padding: 9px 10px;
+  border: 1px solid #c9bba8;
+  border-radius: 4px;
+  background: #fffdf9;
+}
+
+input:focus, select:focus { outline: 2px solid #7a2e1d33; border-color: #7a2e1d; }
+
+.fila { display: flex; gap: 14px; flex-wrap: wrap; }
+
+button {
+  font: inherit;
+  background: #7a2e1d;
+  color: #fff;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: wait; }
+button.secundario { background: #fff; color: #7a2e1d; border: 1px solid #7a2e1d; }
+
+.alerta {
+  background: #fbeaea;
+  border-left: 4px solid #b3261e;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+}
+.alerta ul { margin: 6px 0 0; padding-left: 18px; }
+
+.confirmacion { text-align: center; }
+.sello {
+  display: inline-block;
+  background: #e6f2e8;
+  color: #1f6b35;
+  padding: 4px 12px;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.confirmacion h2 { font-size: 2rem; color: #7a2e1d; margin: 10px 0 4px; }
+
+.resumen {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 18px;
+  text-align: left;
+  max-width: 360px;
+  margin: 20px auto;
+}
+.resumen dt { color: #6b5d52; }
+.resumen dd { margin: 0; font-weight: bold; }
+
+.pie { text-align: center; color: #9a8b7d; font-size: 0.8rem; margin-top: 20px; }
