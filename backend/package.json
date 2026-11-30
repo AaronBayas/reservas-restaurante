@@ -1,0 +1,18 @@
+{
+  "name": "reservas-backend",
+  "version": "1.0.0",
+  "description": "API que recibe y registra reservas de mesa del restaurante La Casona",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "ver-reservas": "node src/scripts/verReservas.js",
+    "ver-log": "node src/scripts/verLog.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
